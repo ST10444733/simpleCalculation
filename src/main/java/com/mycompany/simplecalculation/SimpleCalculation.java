@@ -1,16 +1,15 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.simplecalculation;
+/*
+Simple Calculation
+ST10444733
+Simhika Dhuleep
+This is a project to test the use of github.
+*/
+public class SimpleCalculation 
+{
 
-/**
- *
- * @author lab_services_student
- */
-public class SimpleCalculation {
-
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
+    public static void main(String[] args) 
+    {
+        
     }
 }
